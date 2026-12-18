@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>ACL-Next 订阅链接转换</title>
-	<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/semantic-ui@2.5.0/dist/semantic.min.css">
-	<script src="https://gcore.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
-	<script src="https://gcore.jsdelivr.net/npm/semantic-ui@2.5.0/dist/semantic.min.js"></script>
-	<script src="https://gcore.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+	<link rel="stylesheet" href="https://use.sevencdn.com/npm/semantic-ui@2.5.0/dist/semantic.min.css">
+	<script src="https://use.sevencdn.com/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+	<script src="https://use.sevencdn.com/npm/semantic-ui@2.5.0/dist/semantic.min.js"></script>
+	<script src="https://use.sevencdn.com/npm/sortablejs@1.15.0/Sortable.min.js"></script>
 	<style>
 		body {
 			background-color: #f3f4f5;
@@ -81,27 +81,30 @@
 							<i class="dropdown icon"></i>
 							<div class="text">api.asailor.org</div>
 							<div class="menu">
-							<div class="item" data-value="https://api.asailor.org/sub">api.asailor.org</div>
-							<div class="item" data-value="https://api.subconverter.cc/sub">api.subconverter.cc</div>
-							<div class="item" data-value="custom">手动输入...</div>
+								<div class="item" data-value="https://api.asailor.org/sub">api.asailor.org</div>
+								<div class="item" data-value="https://api.subconverter.cc/sub">api.subconverter.cc</div>
+								<div class="item" data-value="custom">手动输入...</div>
 							</div>
 						</div>
 					</div>
 					<div class="field">
 						<label>GitHub 代理前缀</label>
 						<div class="ui selection dropdown" id="ghproxy-dropdown">
-							<input type="hidden" name="ghProxy" id="ghproxy-value" value="https://ghproxy.xyz/">
+							<input type="hidden" name="ghProxy" id="ghproxy-value" value="https://gh-proxy.org/">
 							<i class="dropdown icon"></i>
-							<div class="text">ghproxy.xyz (推荐)</div>
+							<div class="text">gh-proxy.org (推荐)</div>
 							<div class="menu">
-							<div class="item" data-value="https://ghproxy.xyz/">ghproxy.xyz (推荐)</div>
-							<div class="item" data-value="https://ghproxy.net/">ghproxy.net</div>
-							<div class="item" data-value="https://ghproxy.vip/">ghproxy.vip</div>
-							<div class="item" data-value="https://gh-proxy.org/">gh-proxy.org</div>
-							<div class="item" data-value="https://mirror.ghproxy.com/">mirror.ghproxy.com</div>
-							<div class="item" data-value="https://github.moeyy.xyz/">github.moeyy.xyz</div>
-							<div class="item" data-value="none">不使用代理</div>
-							<div class="item" data-value="custom">手动输入...</div>
+								<div class="item" data-value="https://gh.sevencdn.com/">gh.sevencdn.com (7ED 公共加速)</div>
+								<div class="item" data-value="https://gh-proxy.org/">gh-proxy.org (gh-proxy) [推荐]</div>
+								<div class="item" data-value="https://gh-proxy.com/">gh-proxy.com (gh-proxy)</div>
+								<div class="item" data-value="https://v4.gh-proxy.org/">v4.gh-proxy.org (gh-proxy)</div>
+								<div class="item" data-value="https://v6.gh-proxy.org/">v6.gh-proxy.org (gh-proxy)</div>
+								<div class="item" data-value="https://cdn.gh-proxy.org/">cdn.gh-proxy.org (gh-proxy)</div>
+								<div class="item" data-value="https://gh.gh-proxy.cn/">gh.gh-proxy.cn</div>
+								<div class="item" data-value="https://ghproxy.xyz/">ghproxy.xyz</div>
+								<div class="item" data-value="https://ghproxy.net/">ghproxy.net</div>
+								<div class="item" data-value="none">不使用代理</div>
+								<div class="item" data-value="custom">手动输入...</div>
 							</div>
 						</div>
 					</div>
@@ -122,11 +125,11 @@
 							<i class="dropdown icon"></i>
 							<div class="text">完整版 (TOML · 推荐)</div>
 							<div class="menu">
-							<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.toml">完整版 (TOML · 推荐)</div>
-							<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.Lite.toml">精简版 (TOML)</div>
-							<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.ini">完整版 (INI · 兼容旧后端)</div>
-							<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.Lite.ini">精简版 (INI · 兼容旧后端)</div>
-							<div class="item" data-value="none">不加载配置</div>
+								<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.toml">完整版 (TOML · 推荐)</div>
+								<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.Lite.toml">精简版 (TOML)</div>
+								<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.ini">完整版 (INI · 兼容旧后端)</div>
+								<div class="item" data-value="https://raw.githubusercontent.com/hmjz100/ACL-Next/main/ACL-Next.Lite.ini">精简版 (INI · 兼容旧后端)</div>
+								<div class="item" data-value="none">不加载配置</div>
 							</div>
 						</div>
 					</div>
@@ -137,8 +140,8 @@
 							<i class="dropdown icon"></i>
 							<div class="text">现有转换 URL (支持多行)</div>
 							<div class="menu">
-							<div class="item" data-value="api">现有转换 URL (支持多行)</div>
-							<div class="item" data-value="raw">原始链接列表 (每行一条)</div>
+								<div class="item" data-value="api">现有转换 URL (支持多行)</div>
+								<div class="item" data-value="raw">原始链接列表 (每行一条)</div>
 							</div>
 						</div>
 					</div>
@@ -194,12 +197,16 @@
 
 			// GitHub 加速前缀：解析时统一剥离，生成时按需还原
 			const GH_PROXY_PREFIXES = [
-				/^https?:\/\/ghproxy\.vip\//i,
-				/^https?:\/\/gh-proxy\.org\//i,
+				/^https?:\/\/gh-proxy\.com\//i,
+				/^https?:\/\/(.+\.)?gh-proxy\.org\//i,
 				/^https?:\/\/ghproxy\.net\//i,
+				/^https?:\/\/ghproxy\.xyz\//i,
+				/^https?:\/\/ghproxy\.vip\//i,
 				/^https?:\/\/mirror\.ghproxy\.com\//i,
 				/^https?:\/\/github\.moeyy\.xyz\//i,
 			];
+			const GH_HOST_RE = /(?:^|\/\/|\/)((?:[a-z0-9-]+\.)*(?:github\.com|githubusercontent\.com|githubassets\.com))/i;
+
 			// 取当前生效的 GitHub 代理前缀；返回 '' 表示不套代理
 			function getGhProxy() {
 				const v = $('#ghproxy-value').val();
@@ -212,9 +219,46 @@
 				return v || '';
 			}
 
+			// 剥离代理前缀，还原出原始 GitHub URL
+			// 支持：
+			//   https://gh-proxy.org/https://github.com/user/repo
+			//   https://gh-proxy.org/github.com/user/repo
+			//   https://任意自定义代理/https://github.com/user/repo
+			//   https://任意自定义代理/?url=https://github.com/user/repo
+			// 原始 GitHub URL 会原样返回
 			function stripProxy(url) {
-				let out = url.trim();
+				let out = (url || '').trim();
+				if (!out) return out;
+
+				// 1) 先剥离当前配置的自定义代理（若 DOM 未就绪则忽略）
+				try {
+					const custom = getGhProxy();
+					if (custom) {
+						const esc = custom.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+						out = out.replace(new RegExp('^' + esc, 'i'), '');
+					}
+				} catch (e) { /* ignore */ }
+
+				// 2) 再剥离内置已知前缀
 				for (const re of GH_PROXY_PREFIXES) out = out.replace(re, '');
+
+				// 3) 智能剥离：定位 GitHub 域名，若其前面还有非协议内容，则视为代理前缀截掉
+				const m = out.match(GH_HOST_RE);
+				if (m) {
+					const host = m[1];
+					const hostStart = m.index + m[0].indexOf(host);
+					const before = out.slice(0, hostStart);
+
+					if (!before) {
+						// 没有协议，补全 https://
+						out = 'https://' + out;
+					} else if (!/^https?:\/\/$/i.test(before)) {
+						// 前面还有代理内容（如 https://gh-proxy.org/https://），截断并补协议
+						out = 'https://' + out.slice(hostStart);
+					}
+					// before 正好是 "https://" 或 "http://" 时，说明本身就是原始 URL，不动
+				}
+
 				return out;
 			}
 

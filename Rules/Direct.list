@@ -96,3 +96,12 @@ DOMAIN-SUFFIX,ip138.com
 DOMAIN-SUFFIX,resend.com
 DOMAIN-SUFFIX,userstyles.world
 DOMAIN-SUFFIX,yacd.metacubex.one
+
+# 资源加速
+DOMAIN-SUFFIX,asailor.org
+DOMAIN-SUFFIX,sevencdn.com
+DOMAIN-SUFFIX,gh-proxy.com
+DOMAIN-SUFFIX,gh-proxy.org
+DOMAIN-SUFFIX,gh-proxy.cn
+DOMAIN-SUFFIX,gh-proxy.xyz
+DOMAIN-SUFFIX,gh-proxy.net
